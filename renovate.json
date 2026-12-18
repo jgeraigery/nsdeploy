@@ -1,10 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended"
-  ]
-}
-"extends": [
     "config:best-practices",
     "mergeConfidence:all-badges",
     "github>mend-toolkit/mend-examples//Repo-Integration/Renovate/smart-merge"
