@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "@langchain/core": "1.2.12",
-    "@langchain/openai": "1.5.13",
+    "@langchain/openai": "1.8.8",
     "esbuild": "0.28.2"
   }
 }
