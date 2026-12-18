@@ -1,13 +1,13 @@
 # The browser runtime on the neuro-san TS package is build output, not checked in, so
 # it is built here. Sites and bundles use it unless NSDEPLOY_SERVICE_USE_TS_PACKAGE=off.
-FROM node:26-slim AS runtime-build
+FROM node:26-slim@sha256:733cc443cf6497f7bbaa3e522c0367f36a806b53713eae68cbc28bfbc5e8849b AS runtime-build
 WORKDIR /build/runtime-build
 COPY runtime-build/package.json runtime-build/package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY runtime-build ./
 RUN npm run build
 
-FROM python:3.12-slim
+FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 
 WORKDIR /app
 
